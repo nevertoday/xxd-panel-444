@@ -1,0 +1,119 @@
+{
+  "skill_description": "XXD Panel 444｜Arched White Orbit: keeps the upper photograph and turns the lower half into a Y2K retro-futurist photo-collage on a low-key near-black ground. Its most emotional part is cropped into an arched window with cut-outs, white single-line drawing, starbursts and specks. A thin white elliptical orbit cuts diagonally across the arch, weaving in front and behind. A hollow outlined title from a specific object or place overlaps the lower edge. Hue stays inside the window, muted and greyed from the photo; outside is black and white, low-key and high-contrast. Lettering: a fine line on the arch, the hollow title, two small lines below, any language, simplified Chinese when used, English only as an accent, no musings. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-444 or asks for an arched window, white orbit or hollow title from a photo.",
+  "short_description": "拱窗白轨：把照片里最有情绪的一角裁进近黑拱窗，细白轨道斜穿而过",
+  "zh-CN": {
+    "name": "拱窗白轨",
+    "tagline": "把照片里最有情绪的一角裁进近黑拱窗，细白轨道斜穿而过。",
+    "look": "上半留着原照片，真实的光色和质感都在，这里不加新的字。下半是近黑底上的冷调夜色复古未来摄影拼贴：照片里最有情绪的局部被精准剪出，收进拱形窗，成为框中框，窗外只有黑白，色相只留在窗内，取自照片、含灰，低调而对比强，冷，怀旧，像私语。细白单线、星芒和喷溅的细白点落在黑底上，细白椭圆轨道斜穿拱窗、前后穿插，画面沿中轴对称，角上的小字对称配重，图文与留白在下半大致相当，四周页边清楚匀齐，宽出的两侧留黑。字像手账随手记，也像唱片侧标：拱顶沿弧走细字，描空的块面大标题叠在拱窗下沿，取照片里的具体物件或地点，是这组字里最大的，下面再接小字，不写感悟，文字不限语种，用到中文时用简体，英文只作陪衬。",
+    "traits": [
+      "近黑底上的拱形窗",
+      "斜穿的细白椭圆轨道",
+      "星芒与喷溅细白点",
+      "窗内含灰的照片色",
+      "描空块面大标题",
+      "唱片侧标式随手记"
+    ],
+    "good": [
+      "有一块清楚情绪局部的照片：一杯咖啡、一朵花、一张侧脸、一只狗",
+      "夜色、窗边、室内和湖岸这类适合裁进拱窗的画面",
+      "能用具体物件或地点当标题的照片：床头灯、唱片机、海边"
+    ],
+    "poor": [
+      "满是招牌、商标或成段文字的照片，裁进窗里会带进字",
+      "要窗外上色、底子变亮，或把标题涂成实心字的需求",
+      "要写感悟、让英文当主字，或用繁体字的需求"
+    ]
+  },
+  "en": {
+    "name": "Arched White Orbit",
+    "tagline": "Crops the most emotional fragment into an arched window on near-black, crossed by a thin white orbit.",
+    "look": "The upper half keeps the photograph, with its real light, colour and texture, and adds no new lettering. The lower half is a cool-night retro-futurist photo collage on a near-black ground: the most emotional fragment is cut out precisely and set inside an arched window, a frame within a frame; outside the window only black and white remain, and hue stays inside it, taken from the photo in muted greyed tones, low-key and high-contrast, cool, nostalgic and whispered. White single-line drawing, starbursts and a spatter of fine white specks fall on the black; a thin white elliptical orbit cuts diagonally across the arch, weaving in front and behind; the lower half is symmetrical on a central axis, with small corner blocks balancing one another, image and lettering roughly equal to the empty space, clear even margins, and the extra width on both sides left black. The lettering reads as casual journal notes, like the words on a record's spine: a fine line follows the arch, a hollow outlined block title, the largest in the group and taken from a specific object or place in the photo, overlaps the arch's lower edge, small lines sit beneath it with no musings, text may be in any language, simplified characters when Chinese is used, and English only as an accent.",
+    "traits": [
+      "Arched window on near-black",
+      "Thin white elliptical orbit",
+      "Starbursts and fine white specks",
+      "Muted hue kept inside the window",
+      "Hollow outlined block title",
+      "Record-spine journal notes"
+    ],
+    "good": [
+      "A photo with one clear emotional fragment: a cup of coffee, a flower, a profile, a dog",
+      "Night, a window, an interior or a lakeshore that can be cropped into the arch",
+      "A photo that can be titled by a specific object or place: a bedside lamp, a turntable, the shore"
+    ],
+    "poor": [
+      "Photos full of signs, logos or blocks of writing, which would be carried into the window",
+      "Requests for colour outside the window, a bright ground, or a solid filled title",
+      "Requests to write musings, make English the main lettering, or use traditional Chinese characters"
+    ]
+  },
+  "ja": {
+    "name": "アーチ窓の白軌道",
+    "tagline": "写真でいちばん気配の強い断片を近黒のアーチ窓に切り取り、細い白い軌道を斜めに通します。",
+    "look": "上半分は元の写真のままで、光と色と質感を残し、新しい文字は足しません。下半分は近黒の地に載る冷たい夜のレトロフューチャー写真コラージュで、いちばん気配の強い断片を正確に切り抜いてアーチ窓に収め、窓の外は白黒だけ、色相は窓の中に写真から取った灰みの色として残り、暗く対比が強く、冷たく懐かしく、ささやきのようです。細い白の単線と星のきらめき、飛び散る細かい白点が黒地に落ち、細い白い楕円の軌道がアーチを斜めに横切って前後に絡み、画面は中軸で対称になり、隅の小さな文字が釣り合い、図と文字は余白とほぼ同じ量で、周囲の余白は揃い、はみ出した左右は黒のまま残します。文字は手帖の走り書き、レコードの背ラベルのようで、アーチに沿う細い文字の下に、写真の具体的な物か場所から取った中抜きのブロック体の大きな題がアーチの下縁に重なり、その下に小さな文字が続き、感想は書かず、言語は自由で、中国語なら簡体字、英語は添えものに留めます。",
+    "traits": [
+      "近黒地のアーチ窓",
+      "斜めに横切る細い白軌道",
+      "星のきらめきと細かい白点",
+      "窓内だけの灰みの色",
+      "中抜きのブロック題",
+      "レコード背ラベルの走り書き"
+    ],
+    "good": [
+      "気配の強い断片が一つはっきりした写真：コーヒー、花、横顔、犬",
+      "夜、窓辺、室内、湖岸など、アーチ窓に切り取りやすい画面",
+      "具体的な物や場所を題にできる写真：枕元の灯、レコードプレーヤー、海辺"
+    ],
+    "poor": [
+      "看板、商標、まとまった文字の多い写真（窓の中に文字が入ります）",
+      "窓の外に色を足したい、地を明るくしたい、題を塗りつぶしたい場合",
+      "感想を書きたい、英語を主の文字にしたい、繁体字を使いたい場合"
+    ]
+  },
+  "ko": {
+    "name": "아치창 흰 궤도",
+    "tagline": "사진에서 가장 분위기 있는 한 조각을 거의 검은 아치 창에 넣고, 가는 흰 궤도를 비스듬히 가로지르게 합니다.",
+    "look": "위쪽은 원래 사진 그대로라 빛과 색과 질감이 남고, 새 글자는 넣지 않습니다. 아래쪽은 검기에 가까운 바탕 위의 차가운 밤, 복고적 미래풍 사진 콜라주로, 가장 분위기 있는 부분을 정확하게 잘라 아치 창 안의 틀로 넣고, 창 밖은 흑백만 남기며 색은 창 안에만 사진에서 가져온 잿빛으로 두어, 어둡고 대비가 강하며 차갑고 그리운 속삭임처럼 보입니다. 가는 흰 선과 별빛, 튀긴 잔흰 점이 검은 바탕에 떨어지고, 가는 흰 타원 궤도가 아치를 비스듬히 가로질러 앞뒤로 엇갈리며, 화면은 중심축으로 대칭이고 구석의 작은 글자가 균형을 맞추며, 그림과 글은 여백과 거의 같고, 가장자리 여백은 고르며 옆으로 남는 폭은 검게 둡니다. 글자는 수첩에 흘려 쓴 메모이자 음반 옆면 라벨처럼, 아치를 따라가는 가는 글자 아래로 사진 속 구체적인 사물이나 장소에서 가져온 속이 빈 블록 제목이 아치 아래 가장자리에 겹치고, 그 아래 작은 글자가 이어지며 감상은 쓰지 않고, 언어는 가리지 않되 중국어는 간체, 영어는 곁들임입니다.",
+    "traits": [
+      "검기에 가까운 아치 창",
+      "비스듬히 지나는 가는 흰 궤도",
+      "별빛과 튀긴 잔흰 점",
+      "창 안에만 둔 잿빛",
+      "속이 빈 블록 제목",
+      "음반 옆면 라벨 같은 메모"
+    ],
+    "good": [
+      "분위기 있는 부분이 분명한 사진: 커피 한 잔, 꽃, 옆얼굴, 개",
+      "밤, 창가, 실내, 호숫가처럼 아치 창에 잘라 넣기 좋은 화면",
+      "구체적인 사물이나 장소로 제목을 달 수 있는 사진: 머리맡 등, 턴테이블, 바닷가"
+    ],
+    "poor": [
+      "간판, 상표, 글 덩어리가 많은 사진(창 안으로 글자가 따라 들어옵니다)",
+      "창 밖에 색을 넣거나, 바탕을 밝게 하거나, 제목을 속으로 채우고 싶은 경우",
+      "감상을 쓰거나, 영어를 주된 글자로 쓰거나, 번체자를 쓰고 싶은 경우"
+    ]
+  },
+  "ar": {
+    "name": "مدار النافذة المقوسة",
+    "tagline": "يقصّ أكثر جزء في الصورة إحساسًا داخل نافذة مقوسة على أرض شبه سوداء، ويقطعه مدار أبيض رفيع.",
+    "look": "يبقى النصف العلوي الصورة كما هي، بضوئها ولونها وملمسها، ومن دون كتابة جديدة. يصير النصف السفلي ملصق صور بطابع مستقبلي استرجاعي في ليل بارد، على أرضية قريبة من الأسود: يُقصّ الجزء الأشد إحساسًا بدقة ويُوضع في نافذة مقوسة، إطارًا داخل إطار، ولا يبقى خارج النافذة إلا الأسود والأبيض، وتبقى الصبغة داخلها وحدها، مأخوذة من الصورة بدرجات مغبرّة، في مفتاح منخفض وتباين عالٍ، باردة وفيها حنين، كأنها همس. يرسم خط أبيض مفرد مع وميض نجمي ورذاذ من نقط بيضاء دقيقة على السواد، ويقطع مدار بيضاوي أبيض رفيع القوس مائلًا، مارًّا من أمامه ومن خلفه، وتتزن الكتلة على محور وسطي وتتوازن الكتل الصغيرة في الزوايا، ويتقارب مقدار الصورة والكتابة مع الفراغ، مع هوامش واضحة متساوية، ويبقى العرض الزائد على الجانبين أسود. تجري الكتابة كملاحظات دفتر عابرة، مثل كلمات على كعب أسطوانة: سطر رفيع على منحنى القوس، وعنوان كتلي مفرّغ هو الأكبر في المجموعة، مأخوذ من شيء أو مكان محدد في الصورة، يتراكب على الحافة السفلى للقوس، وتحته كتابة صغيرة بلا خواطر، وبأي لغة، وبالصينية المبسطة إن استُخدمت، والإنجليزية لمسة لا أكثر.",
+    "traits": [
+      "نافذة مقوسة على أرض شبه سوداء",
+      "مدار أبيض بيضاوي رفيع",
+      "وميض نجمي ونقط بيضاء دقيقة",
+      "صبغة مغبرّة داخل النافذة فقط",
+      "عنوان كتلي مفرّغ",
+      "ملاحظات ككلمات كعب الأسطوانة"
+    ],
+    "good": [
+      "صورة فيها جزء واضح الإحساس: فنجان قهوة، زهرة، وجه جانبي، كلب",
+      "ليل أو نافذة أو داخل غرفة أو ضفة بحيرة يمكن قصها في القوس",
+      "صورة يُعنون بشيء أو مكان محدد فيها: مصباح سرير، جهاز أسطوانات، شاطئ"
+    ],
+    "poor": [
+      "صور مليئة باللافتات أو الشعارات أو كتل الكتابة، إذ تدخل الكتابة إلى النافذة",
+      "طلب لون خارج النافذة، أو أرضية ساطعة، أو عنوان مصمت مملوء",
+      "طلب كتابة خواطر، أو جعل الإنجليزية النص الرئيس، أو استخدام الصينية التقليدية"
+    ]
+  }
+}
