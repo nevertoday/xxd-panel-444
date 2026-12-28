@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 444｜Arched White Orbit: keeps the upper photograph and turns the lower half into a Y2K retro-futurist photo-collage on a low-key near-black ground. Its most emotional part is cropped into an arched window with cut-outs, white single-line drawing, starbursts and specks. A thin white elliptical orbit cuts diagonally across the arch, weaving in front and behind. A hollow outlined title from a specific object or place overlaps the lower edge. Hue stays inside the window, muted and greyed from the photo; outside is black and white, low-key and high-contrast. Lettering: a fine line on the arch, the hollow title, two small lines below, any language, simplified Chinese when used, English only as an accent, no musings. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-444 or asks for an arched window, white orbit or hollow title from a photo.",
-  "short_description": "拱窗白轨：把照片里最有情绪的一角裁进近黑拱窗，细白轨道斜穿而过",
+  "short_description": "黑底白星环·拱形窗蒙版·单曲黑胶袋：把照片里最有情绪的一角裁进近黑拱窗，细白轨道斜穿而过",
   "zh-CN": {
-    "name": "拱窗白轨",
+    "name": "黑底白星环·拱形窗蒙版·单曲黑胶袋",
+    "old_name": "拱窗白轨",
+    "open": "像在黑墙上凿出一扇白边拱窗，颜色只留在窗里。窗外退成黑白，星环和星芒绕在四周。",
+    "points": [
+      {
+        "title": "把月亮编成黑胶第三首",
+        "text": "城市楼影那张，橙黄的满月悬在灰蓝夜空里。三个角印着A面、33⅓转和第三首。挂上唱片标记，夜景就有了曲目单的架势。",
+        "sample": "sample-02.png"
+      },
+      {
+        "title": "细白描空的大字不发堵",
+        "text": "字大未必显得重。雨夜咖啡那张，「咖啡与窗」用细白线描空，透出书页和黑底。笔画空着不填死，下半截依然松快不发堵。",
+        "sample": "sample-01.png"
+      }
+    ],
+    "trick": "先用白线拱窗在黑底上裁出照片，只留窗里带颜色。再画椭圆白环穿过拱窗。前半段压在前面，后半段藏在后面，就有纵深。最后在窗下沿压描空大字。",
+    "trick_prompt": "近黑底色，细白拱窗裁出照片，窗内留色，窗外黑白；细白椭圆环前后穿插拱窗，配星芒，下沿压描空大字，四角放小字。",
+    "when": "暗调或带亮点的照片：雨夜窗边的杯子、夜空里的圆月、车窗里的白狗。",
     "tagline": "把照片里最有情绪的一角裁进近黑拱窗，细白轨道斜穿而过。",
     "look": "上半留着原照片，真实的光色和质感都在，这里不加新的字。下半是近黑底上的冷调夜色复古未来摄影拼贴：照片里最有情绪的局部被精准剪出，收进拱形窗，成为框中框，窗外只有黑白，色相只留在窗内，取自照片、含灰，低调而对比强，冷，怀旧，像私语。细白单线、星芒和喷溅的细白点落在黑底上，细白椭圆轨道斜穿拱窗、前后穿插，画面沿中轴对称，角上的小字对称配重，图文与留白在下半大致相当，四周页边清楚匀齐，宽出的两侧留黑。字像手账随手记，也像唱片侧标：拱顶沿弧走细字，描空的块面大标题叠在拱窗下沿，取照片里的具体物件或地点，是这组字里最大的，下面再接小字，不写感悟，文字不限语种，用到中文时用简体，英文只作陪衬。",
     "traits": [
